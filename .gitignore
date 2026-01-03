@@ -1,0 +1,11 @@
+essays/essays_glove50d_2467.p
+essays/.ipynb_checkpoints
+essays/essays2467.p
+essays/essays11142.p
+essays/essays89364.p
+docu/papers
+venv/
+__pycache__/
+data/pretrained/glove.6B.50d.txt
+data/training/mbti_1.csv
+data/training/typed_comments.csv
